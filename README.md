@@ -17,7 +17,7 @@
 
 ---
 
-## 📑 Sumário
+##  Sumário
 
 - [Sobre o projeto](#-sobre-o-projeto)
 - [Demo](#-demo)
@@ -34,7 +34,7 @@
 
 ---
 
-## 💡 Sobre o projeto
+##  Sobre o projeto
 
 O **User CRUD API** é um projeto Full Stack que permite **cadastrar, listar e remover usuários** através de uma interface moderna em Dark Mode. O frontend em React consome uma API REST feita com Express, que se comunica com o MongoDB Atlas por meio do Prisma ORM.
 
@@ -42,7 +42,7 @@ O objetivo é praticar a integração completa entre frontend, backend e banco d
 
 ---
 
-## 🚀 Demo
+##  Demo
 
 | Serviço | Link |
 | --- | --- |
@@ -53,7 +53,7 @@ O objetivo é praticar a integração completa entre frontend, backend e banco d
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - ✅ Cadastro de usuários
 - ✅ Listagem de usuários
@@ -65,7 +65,7 @@ O objetivo é praticar a integração completa entre frontend, backend e banco d
 
 ---
 
-## 🌐 Tecnologias
+##  Tecnologias
 
 **Frontend**
 
@@ -89,7 +89,7 @@ O objetivo é praticar a integração completa entre frontend, backend e banco d
 
 ---
 
-## ⚙️ Arquitetura
+##  Arquitetura
 
 ```
 ┌──────────────┐   HTTP/JSON   ┌──────────────┐    Prisma    ┌───────────────┐
@@ -105,7 +105,7 @@ O objetivo é praticar a integração completa entre frontend, backend e banco d
 
 ---
 
-## 📌 Endpoints da API
+##  Endpoints da API
 
 **Base URL:** `https://auth-api-oxvj.onrender.com`
 
@@ -176,7 +176,7 @@ DELETE /users/:id
 
 ---
 
-## 📦 Como rodar localmente
+##  Como rodar localmente
 
 ### Pré-requisitos
 
@@ -221,7 +221,7 @@ O frontend estará disponível em `http://localhost:5173`.
 
 ---
 
-## 🔐 Variáveis de ambiente
+##  Variáveis de ambiente
 
 **`backend/.env`**
 
@@ -233,7 +233,7 @@ DATABASE_URL="mongodb+srv://<usuario>:<senha>@<cluster>.mongodb.net/<database>"
 
 ---
 
-## 🗂️ Estrutura de pastas
+##  Estrutura de pastas
 
 ```
 user-crud/
@@ -257,7 +257,7 @@ user-crud/
 
 ---
 
-## 🧠 Aprendizados
+##  Aprendizados
 
 - Construção de APIs REST com Node.js e Express
 - Modelagem e acesso a dados com Prisma ORM + MongoDB
@@ -269,7 +269,7 @@ user-crud/
 
 ---
 
-## 🗺️ Próximos passos
+##  Próximos passos
 
 - [ ] Editar usuários (`PUT /users/:id`)
 - [ ] Validação de dados no backend
@@ -280,7 +280,7 @@ user-crud/
 
 ---
 
-## 👨‍💻 Autor
+##  Autor
 
 <p>
   <strong>João Pedro</strong><br />
@@ -289,4 +289,4 @@ user-crud/
 
 ---
 
-<p align="center">Feito com 💜 por João Pedro. Se curtiu o projeto, deixe uma ⭐!</p>
+<p align="center">Feito por João Pedro.</p>
